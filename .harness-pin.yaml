@@ -1,0 +1,24 @@
+profile: nextjs-frontend
+delivery_contract: sdd-delivery/v2
+
+rules:
+  repo: drivestream-lab/nextjs-bff-rules
+  ref: v0.1.4
+
+agent_skills:
+  repo: drivestream-lab/prayog-skills
+  ref: v0.5.5
+  profile: nextjs-frontend
+  skills:
+    - spec-draft
+    - initiative-feasibility
+    - spec-technical-review
+    - spec-implementation-plan
+    - pre-implement
+    - loop-spec
+    - learning-extract
+    - ground-spec
+    - purge-initiative-artifacts-app
+    - commit-workspace
+    - open-draft-pr
+    - create-board-tickets

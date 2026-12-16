@@ -1,0 +1,37 @@
+# Frontend / BFF profile — copy to .github/CODEOWNERS in each app repo
+# Replace @tarento-sdd-poc-0538/... with actual GitHub org/team names.
+#
+# Branch protection required:
+#   Settings → Branches → develop → "Require review from Code Owners" ON
+#
+# Sign-off workflow: launchpad/playbook/ship/delivery-workflow.md § Sign-off workflow
+
+# ── Spec pipeline reports (skill gates) ──────────────────────────────────────
+
+# TDD requires PE sign-off before /spec-implementation-plan runs
+/docs/specification/reports/Technical-Review-*       @tarento-sdd-poc-0538/pe-team
+
+# Implementation plan requires dev lead review before /create-board-tickets (gh issue create per wave)
+/docs/specification/reports/Implementation-Plan-*    @tarento-sdd-poc-0538/pe-team
+
+# Ground reports gate the next wave — tech lead must approve
+/docs/specification/reports/Ground-Report-*          @tarento-sdd-poc-0538/pe-team
+
+# Feasibility reports — PM answers product questions on the PR
+/docs/specification/reports/Feasibility-Report-*     @tarento-sdd-poc-0538/pm-team @tarento-sdd-poc-0538/pe-team
+
+# ── Product specs ─────────────────────────────────────────────────────────────
+
+/docs/specification/product/                         @tarento-sdd-poc-0538/pm-team @tarento-sdd-poc-0538/pe-team
+/docs/specification/adr/                             @tarento-sdd-poc-0538/pe-team
+/docs/specification/as-built/                        @tarento-sdd-poc-0538/pe-team
+
+# ── Source ────────────────────────────────────────────────────────────────────
+
+/app/                                                @tarento-sdd-poc-0538/pe-team
+/lib/                                                @tarento-sdd-poc-0538/pe-team
+/src/                                                @tarento-sdd-poc-0538/pe-team
+
+# ── Default ───────────────────────────────────────────────────────────────────
+
+*                                                    @tarento-sdd-poc-0538/pe-team
